@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "elykia",
+  "displayName": "Elykia",
+  "version": "1.0.0",
+  "description": "Ecommerce sales, marketing attribution and ad channel analytics from your Elykia profiles, plus cost settings you confirm before saving.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Summarize my store's performance over the last 30 days.",
+    "Compare how each attribution model credits revenue to my channels.",
+    "Which products sold the most this month?"
+  ],
+  "author": {
+    "name": "Elykia LLC",
+    "url": "https://www.elykia.com.ar"
+  },
+  "homepage": "https://www.elykia.com.ar",
+  "license": "Proprietary",
+  "keywords": [
+    "marketing analytics",
+    "attribution",
+    "ecommerce",
+    "sales",
+    "campaigns"
+  ]
+}
